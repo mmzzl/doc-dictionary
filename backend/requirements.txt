@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn>=0.27
+httpx>=0.26
+beautifulsoup4>=4.12
+lxml>=5.0
+python-multipart>=0.0.9
+# 可选：向量语义搜索（首次运行会下载 ~130MB 模型）
+sentence-transformers>=3.0

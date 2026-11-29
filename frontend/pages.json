@@ -1,0 +1,20 @@
+{
+  "pages": [
+    { "path": "pages/search/search", "style": { "navigationBarTitleText": "文档字典" } },
+    { "path": "pages/detail/detail", "style": { "navigationBarTitleText": "词条详情" } },
+    { "path": "pages/books/books", "style": { "navigationBarTitleText": "书籍管理" } }
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#2b5cff",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f6fa"
+  },
+  "tabBar": {
+    "color": "#8a8f99",
+    "selectedColor": "#2b5cff",
+    "list": [
+      { "pagePath": "pages/search/search", "text": "查询" },
+      { "pagePath": "pages/books/books", "text": "书籍" }
+    ]
+  }
+}
